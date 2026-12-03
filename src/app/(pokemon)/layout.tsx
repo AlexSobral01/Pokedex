@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { MinimalistNavBar } from "@/components/MinimalistNavBar";
-import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Pokedex",
-  description: "creating a pokedex for learning",
+  description: "Pokedex is a web application that allows users to explore and learn about different Pokémon species. It provides detailed information, images, and statistics for each Pokémon, making it a valuable resource for fans and enthusiasts of the Pokémon franchise.",
 };
 
 export default function RootLayout({

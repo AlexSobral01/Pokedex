@@ -11,5 +11,7 @@ type PokemonSpeciesType = {
 
 type FlavorText = {
     flavor_text: string;
-    language: string;
+    language: {
+        name: string;
+    };
 }

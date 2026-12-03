@@ -13,7 +13,7 @@ const pokePage = async({ params }: { params: Promise<{ id: string }> }) => {
     const pokemonDescriptionApi:PokemonSpeciesType = await PokemonSpeciesApi(Number(id));
 
     const defaultTypes = pokemon.types[0]?.type.name ?? "normal";
-    const pokemonDescription = pokemonDescriptionApi.flavor_text_entries[0].flavor_text.replace(/[\n\f\r]/g, " ");
+    const pokemonDescription = pokemonDescriptionApi.flavor_text_entries.find((entry) => entry.language.name === "en")?.flavor_text.replace(/[\n\f\r]/g, " ") || "No description available.";
 
     async function getEvolution( pokemon: Evolves_to, evolutions: PokemonType[] = []): Promise<PokemonType[]> {
         const pokemonDetailed: PokemonType = await pokemonApi(pokemon.species.name);
