@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { MinimalistNavBar } from "@/components/MinimalistNavBar";
+import { Footer } from "@/components/icons/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -34,6 +35,7 @@ export default function RootLayout({
       >
         <MinimalistNavBar />
         {children}
+        <Footer />
       </body>
     </html>
   );

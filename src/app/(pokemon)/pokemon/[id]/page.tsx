@@ -33,7 +33,7 @@ const pokePage = async({ params }: { params: Promise<{ id: string }> }) => {
 
     return (
         <>
-        <main className="mt-20 mx-6">
+        <main className="my-20 mx-6">
             <section className={"md:flex shadow-md rounded-2xl overflow-hidden "+BorderAndShadowTypes[defaultTypes]}>
                 <div className="relative">
                     <div className={BorderAndShadowTypes[defaultTypes] +" " + BackgroundByTypes[defaultTypes]+ " relative h-60 md:w-50 rounded-t-2xl rounded-b-full md:rounded-l-2xl md:rounded-r-full flex justify-center items-center "+ BorderAndShadowTypes}>
