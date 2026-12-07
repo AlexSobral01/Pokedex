@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Copyright Disclaimer | Pokédex",
   description:
-    "Copyright information, intellectual property notices, and trademark disclaimer for the Pokédex website.",
+    "Copyright disclaimer for this independent Pokémon fan-made project.",
 };
 
 const sections = [
@@ -13,183 +13,142 @@ const sections = [
     title: "1. About This Website",
     content: (
       <p>
-        Pokédex is an independent, fan-made educational project
-        created to provide information about Pokémon, including
-        species data, characteristics, and other related content.
-        This website is not an official Pokémon product.
+        Pokédex is an independent, fan-made project created out of personal
+        interest and appreciation for the Pokémon franchise.
+        <br /><br />
+        This website is maintained by a Pokémon fan for informational and
+        educational purposes. It is not an official Pokémon website and is
+        not affiliated with, endorsed by, sponsored by, or associated with
+        The Pokémon Company, Nintendo, Game Freak, or Creatures Inc.
       </p>
     ),
   },
   {
     title: "2. Pokémon Intellectual Property",
     content: (
-      <>
-        <p>
-          Pokémon, Pokémon character names, logos, artwork,
-          images, sprites, and other related materials are
-          trademarks and intellectual property of their
-          respective owners, including Nintendo, Creatures Inc.,
-          and GAME FREAK inc.
-        </p>
-        <p>
-          All rights to these materials remain with their
-          respective copyright and trademark holders.
-          Their appearance on this website does not imply
-          ownership or a claim of rights by this project.
-        </p>
-      </>
-    ),
-  },
-  {
-    title: "3. Original Content",
-    content: (
-      <>
-        <p>
-          Original content created specifically for this website,
-          including its original text, code, design, and
-          presentation, belongs to the website creator unless
-          otherwise stated.
-        </p>
-        <p>
-          Third-party materials displayed on this website are
-          excluded from this claim and remain subject to their
-          respective licenses and ownership rights.
-        </p>
-      </>
-    ),
-  },
-  {
-    title: "4. Third-Party Content and Data",
-    content: (
-      <>
-        <p>
-          This website uses third-party services and resources,
-          including PokéAPI, to retrieve and display Pokémon
-          information.
-        </p>
-        <p>
-          Pokémon-related data, images, and other materials
-          obtained through third-party sources remain subject
-          to the rights and terms established by their
-          respective owners and providers.
-        </p>
-        <p>
-          For more information about the data provider, visit{" "}
-          <a
-            href="https://pokeapi.co/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-amber-400 hover:underline"
-          >
-            PokéAPI
-          </a>.
-        </p>
-      </>
-    ),
-  },
-  {
-    title: "5. No Official Affiliation",
-    content: (
       <p>
-        This website is not affiliated with, endorsed by,
-        sponsored by, or officially connected to Nintendo,
-        The Pokémon Company, GAME FREAK inc., or Creatures Inc.
-        All references to Pokémon and related properties are
-        made for informational and fan-related purposes.
+        Pokémon, Pokémon character names, images, artwork, sprites, logos,
+        trademarks, and all related intellectual property belong to their
+        respective owners.
+        <br /><br />
+        This website does not claim ownership of any Pokémon-related
+        intellectual property, nor does it claim to hold any license,
+        authorization, or permission to use these materials.
+        <br /><br />
+        All rights remain with their respective copyright and trademark
+        holders.
       </p>
     ),
   },
   {
-    title: "6. Permitted Use",
+    title: "3. Third-Party Content and Resources",
     content: (
       <p>
-        You may access and use this website for personal,
-        educational, and informational purposes. Reproducing,
-        redistributing, or commercially using original website
-        content without permission is not permitted, except
-        where applicable law allows otherwise. Third-party
-        materials remain subject to their respective rights
-        and licensing terms.
+        This website may display Pokémon-related information, images,
+        sprites, and other resources obtained through third-party services,
+        including{" "}
+        <Link
+          href="https://pokeapi.co/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-green-500 hover:underline"
+        >
+          PokéAPI
+        </Link>
+        .
+        <br /><br />
+        Such materials remain the property of their respective owners and
+        are subject to their applicable copyrights, licenses, and terms
+        of use.
       </p>
     ),
   },
   {
-    title: "7. Copyright Concerns and Requests",
+    title: "4. Advertising and Website Maintenance",
     content: (
-      <>
-        <p>
-          If you are a copyright or trademark owner, or an
-          authorized representative, and believe that material
-          displayed on this website infringes your rights,
-          please contact us.
-        </p>
-        <p>
-          We are willing to review legitimate requests and
-          take appropriate action when necessary, including
-          correcting attribution or removing disputed material.
-        </p>
-        <p>
-          Please include the relevant material, its location
-          on the website, and sufficient information to
-          identify your rights and the nature of your request.
-        </p>
-        <p>
-          You can submit a request through our{" "}
-          <Link
-            href="/contact"
-            className="text-amber-400 hover:underline"
-          >
-            Contact page
-          </Link>.
-        </p>
-      </>
+      <p>
+        This website may display third-party advertisements, including
+        advertisements provided by Google AdSense.
+        <br /><br />
+        Advertising is used as a means of supporting hosting, maintenance,
+        and other operational costs associated with keeping this fan
+        project available online.
+        <br /><br />
+        The presence of advertisements does not imply ownership of,
+        affiliation with, or authorization to commercially use any
+        Pokémon-related intellectual property.
+      </p>
     ),
   },
   {
-    title: "8. Changes to This Disclaimer",
+    title: "5. Original Website Content",
     content: (
       <p>
-        We may update this Copyright Disclaimer when website
-        content, services, or applicable requirements change.
-        Any updates will be published on this page with a
-        revised date.
+        Original code, written descriptions, design elements, and other
+        content independently created for this website belong to their
+        respective authors, unless otherwise stated.
+        <br /><br />
+        This does not include Pokémon-related materials or other
+        third-party content, which remain subject to their respective
+        owners&apos; rights.
+      </p>
+    ),
+  },
+  {
+    title: "6. Copyright Concerns",
+    content: (
+      <p>
+        If you are a copyright or trademark owner, or an authorized
+        representative, and believe that material displayed on this website
+        infringes your rights, please contact us through our{" "}
+        <Link
+          href="/support"
+          className="text-green-500 hover:underline"
+        >
+          Support page
+        </Link>
+        .
+        <br /><br />
+        Please include sufficient information to identify the material in
+        question and its location on the website.
+        <br /><br />
+        We take legitimate copyright concerns seriously and will review
+        appropriate requests and take action when necessary.
+      </p>
+    ),
+  },
+  {
+    title: "7. Changes to This Disclaimer",
+    content: (
+      <p>
+        This disclaimer may be updated from time to time to reflect
+        changes to the website, its content, or applicable requirements.
       </p>
     ),
   },
 ];
 
-export default function CopyrightDisclaimerPage() {
+export default function CopyrightPage() {
   return (
-    <main className="mx-auto w-full max-w-4xl px-6 py-12">
-      <header className="mb-10 space-y-4">
-        <p className="text-sm font-semibold uppercase tracking-wider text-green-500">
-          Intellectual property
-        </p>
-
-        <h1 className="text-3xl font-bold sm:text-4xl">
+    <main className="mx-auto max-w-4xl px-6 py-12">
+      <header className="mb-10">
+        <h1 className="mb-3 text-3xl font-bold text-slate-900 dark:text-white">
           Copyright Disclaimer
         </h1>
 
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-slate-500 dark:text-slate-400">
           Last updated: December 7, 2026
-        </p>
-
-        <p className="leading-7 text-gray-600 dark:text-gray-300">
-          This Copyright Disclaimer explains the ownership
-          of original website content, the use of third-party
-          materials, and the relationship between this project
-          and the Pokémon franchise.
         </p>
       </header>
 
-      <div className="space-y-9">
+      <div className="space-y-8">
         {sections.map((section) => (
           <section key={section.title} className="space-y-3">
-            <h2 className="text-xl font-semibold">
+            <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
               {section.title}
             </h2>
 
-            <div className="space-y-3 leading-7 text-gray-600 dark:text-gray-300">
+            <div className="text-sm leading-7 text-slate-600 dark:text-slate-300">
               {section.content}
             </div>
           </section>

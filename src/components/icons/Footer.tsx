@@ -11,8 +11,7 @@ const exploreLinks = [
 const legalLinks = [
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Cookie Policy", href: "/cookie-policy" },
-  { label: "Copyright Dnformation", href: "/copyright" },
-  { label: "Copyright Disclaimer", href: "/copyright-disclaimer" },
+  { label: "Copyright Disclaimer", href: "/copyright" },
 ];
 
 export function Footer() {
