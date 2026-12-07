@@ -34,10 +34,10 @@ export default function Home() {
         <table className="w-full border border-gray-300 rounded-lg text-white overflow-hidden">
           <thead className="bg-cyan-800">
             <tr className="p-4">
-              <th className="border border-gray-500 py-1 px-2">Tipo Atacante</th>
-              <th className="border border-gray-500 py-1 px-2">Super eficaz contra</th>
-              <th className="border border-gray-500 py-1 px-2">Pouco eficaz contra</th>
-              <th className="border border-gray-500 py-1 px-2">Imune</th>
+              <th className="border border-gray-500 py-1 px-2">Attacking Type</th>
+              <th className="border border-gray-500 py-1 px-2">Super Effective Against</th>
+              <th className="border border-gray-500 py-1 px-2">Not Very Effective Against</th>
+              <th className="border border-gray-500 py-1 px-2">Immune</th>
             </tr>
           </thead>
           <tbody className="bg-cyan-950">
