@@ -11,15 +11,14 @@ const exploreLinks = [
 const legalLinks = [
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Cookie Policy", href: "/cookie-policy" },
-  { label: "Copyright Disclaimer", href: "/copyright" },
+  { label: "Copyright Dnformation", href: "/copyright" },
+  { label: "Copyright Disclaimer", href: "/copyright-disclaimer" },
 ];
 
 export function Footer() {
   return (
     <footer className="border-t border-slate-700/60 bg-slate-950 text-gray-300">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 py-12 sm:grid-cols-2 lg:grid-cols-3">
-
-        {/* About */}
         <div className="space-y-4">
           <h2 className="text-xl font-bold text-white">
             Pokédex
@@ -31,8 +30,6 @@ export function Footer() {
             explore the world of Pokémon.
           </p>
         </div>
-
-        {/* Explore */}
         <div className="space-y-4">
           <h3 className="font-semibold text-white">
             Explore
@@ -52,7 +49,6 @@ export function Footer() {
           </ul>
         </div>
 
-        {/* Legal */}
         <div className="space-y-4">
           <h3 className="font-semibold text-white">
             Legal

@@ -1,5 +1,4 @@
 import { ControllerIcon } from "@/components/icons/ControllerIcon";
-import { Footer } from "@/components/icons/Footer";
 import { IconsContainer } from "@/components/icons/IconsContainer";
 import { MapIcon } from "@/components/icons/MapIcon";
 import { SearchIcon } from "@/components/icons/SearchIcon";
@@ -155,7 +154,6 @@ export default function Home() {
       </section>
       <SearchPokemon />
       <Pagination />
-      <Footer />
     </>
   );
 }
