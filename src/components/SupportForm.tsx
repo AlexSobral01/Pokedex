@@ -58,7 +58,7 @@ export const SupportForm = () => {
     return (
         <form
             onSubmit={handleSubmit}
-            className="flex flex-col gap-5 max-w-xl mx-6"
+            className="flex flex-col gap-5 max-w-xl"
         >
             <div className="flex flex-col gap-1">
                 <label htmlFor="name">Name</label>

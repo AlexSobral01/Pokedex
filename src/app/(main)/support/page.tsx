@@ -44,8 +44,7 @@ const supportPage = () => {
                     />
                 </div>
             </section>
-
-            <section>
+            <section className="mx-6">
                 <SupportForm />
             </section>
         </>
