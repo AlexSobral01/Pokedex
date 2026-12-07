@@ -15,8 +15,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pokedex",
-  description: "Pokedex is a web application that allows users to explore and learn about different Pokémon species. It provides detailed information, images, and statistics for each Pokémon, making it a valuable resource for fans and enthusiasts of the Pokémon franchise.",
+  metadataBase: new URL("https://pokedex-hazel-rho.vercel.app"),
+  title: {
+    default: "Pokédex – Explore the Pokémon World",
+    template: "%s | Pokédex",
+  },
+  description:
+    "Discover Pokémon, explore their abilities, learn about their types, and dive into the world of Pokémon.",
+  applicationName: "Pokédex",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    siteName: "Pokédex",
+    title: "Pokédex – Explore the Pokémon World",
+    description:
+      "Discover Pokémon, explore their abilities, learn about their types, and dive into the world of Pokémon.",
+  },
+  twitter: {
+    card: "summary",
+    title: "Pokédex – Explore the Pokémon World",
+    description:
+      "Discover Pokémon, explore their abilities, learn about their types, and dive into the world of Pokémon.",
+  },
 };
 
 export default function RootLayout({
